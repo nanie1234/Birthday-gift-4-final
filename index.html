@@ -1,0 +1,3117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090014">
+
+<title>For My Soul ❤️</title>
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+
+    font-family:
+        "Trebuchet MS",
+        Arial,
+        sans-serif;
+
+    color: white;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            #7300ff 0,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 30%,
+            #ff008c 0,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 50% 90%,
+            #ff0055 0,
+            transparent 35%
+        ),
+
+        #08000f;
+}
+
+button {
+    font-family: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =====================================================
+   BACKGROUND PARTICLES
+===================================================== */
+
+#particles {
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.page {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    min-height: 100vh;
+
+    padding:
+        20px
+        15px
+        60px;
+
+    display: flex;
+    justify-content: center;
+}
+
+
+/* =====================================================
+   SCREENS
+===================================================== */
+
+.screen {
+    width: 100%;
+    max-width: 760px;
+
+    min-height: 90vh;
+
+    display: none;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    animation:
+        screenIn
+        0.7s
+        ease;
+}
+
+.screen.active {
+    display: flex;
+}
+
+@keyframes screenIn {
+
+    from {
+        opacity: 0;
+        transform:
+            translateY(35px)
+            scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =====================================================
+   COMMON
+===================================================== */
+
+.emoji-title {
+    font-size:
+        clamp(
+            55px,
+            16vw,
+            100px
+        );
+
+    animation:
+        crazyEmoji
+        1.5s
+        infinite;
+
+    filter:
+        drop-shadow(
+            0 0 25px
+            #ff00aa
+        );
+}
+
+@keyframes crazyEmoji {
+
+    0%,
+    100% {
+        transform:
+            rotate(-8deg)
+            scale(1);
+    }
+
+    50% {
+        transform:
+            rotate(8deg)
+            scale(1.15);
+    }
+}
+
+
+h1 {
+    margin-top: 12px;
+
+    font-size:
+        clamp(
+            36px,
+            10vw,
+            70px
+        );
+
+    line-height: 1;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff4da6,
+            white,
+            #bd7cff,
+            #ff4da6
+        );
+
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    animation:
+        rainbowText
+        3s
+        linear
+        infinite;
+}
+
+@keyframes rainbowText {
+
+    to {
+        background-position:
+            300%;
+    }
+}
+
+
+.subtitle {
+    margin-top: 20px;
+
+    max-width: 600px;
+
+    color: #f6dff1;
+
+    font-size:
+        clamp(
+            16px,
+            4.5vw,
+            20px
+        );
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.card {
+    width: 100%;
+
+    margin-top: 28px;
+
+    padding:
+        28px
+        20px;
+
+    border-radius: 28px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .18
+        );
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .07
+        );
+
+    backdrop-filter:
+        blur(18px);
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    box-shadow:
+
+        0 20px 80px
+        rgba(
+            0,
+            0,
+            0,
+            .35
+        ),
+
+        inset 0 0 30px
+        rgba(
+            255,
+            255,
+            255,
+            .04
+        );
+}
+
+
+/* =====================================================
+   MAIN BUTTON
+===================================================== */
+
+.main-btn {
+
+    margin-top: 25px;
+
+    border: none;
+
+    border-radius: 100px;
+
+    padding:
+        16px
+        28px;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff007f,
+            #7b2cff
+        );
+
+    box-shadow:
+        0 0 30px
+        rgba(
+            255,
+            0,
+            150,
+            .45
+        );
+
+    transition:
+        transform .25s,
+        box-shadow .25s;
+}
+
+.main-btn:hover {
+
+    transform:
+        scale(1.07);
+
+    box-shadow:
+        0 0 50px
+        rgba(
+            255,
+            0,
+            150,
+            .8
+        );
+}
+
+.main-btn:active {
+
+    transform:
+        scale(.94);
+}
+
+
+/* =====================================================
+   GAME 1
+===================================================== */
+
+.game-info {
+
+    margin-top: 18px;
+
+    font-size: 17px;
+
+    color:
+        #ffd6ed;
+}
+
+.score {
+
+    font-size: 23px;
+
+    font-weight: bold;
+
+    color:
+        #ff77bd;
+}
+
+
+#gameArea {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 310px;
+
+    margin-top: 20px;
+
+    overflow: hidden;
+
+    border-radius: 25px;
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .15
+        );
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(
+                255,
+                0,
+                170,
+                .12
+            ),
+            transparent 60%
+        ),
+
+        rgba(
+            0,
+            0,
+            0,
+            .2
+        );
+}
+
+
+.catch-heart {
+
+    position: absolute;
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 42px;
+
+    cursor: pointer;
+
+    animation:
+        heartWiggle
+        .5s
+        infinite
+        alternate;
+
+    filter:
+        drop-shadow(
+            0 0 12px
+            #ff007f
+        );
+
+    transition:
+        transform .15s;
+}
+
+.catch-heart:active {
+
+    transform:
+        scale(.7);
+}
+
+@keyframes heartWiggle {
+
+    from {
+        transform:
+            rotate(-12deg);
+    }
+
+    to {
+        transform:
+            rotate(12deg);
+    }
+}
+
+
+/* =====================================================
+   COOKIE GAME
+===================================================== */
+
+.cookie {
+
+    width: 170px;
+    height: 170px;
+
+    margin:
+        25px
+        auto
+        5px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    font-size: 70px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ffdb70,
+            #c87522
+        );
+
+    box-shadow:
+
+        inset -15px -15px 25px
+        rgba(
+            80,
+            30,
+            0,
+            .25
+        ),
+
+        0 0 35px
+        rgba(
+            255,
+            190,
+            50,
+            .35
+        );
+
+    transition:
+        transform .15s;
+}
+
+.cookie:active {
+
+    transform:
+        scale(.88)
+        rotate(8deg);
+}
+
+.cookie-text {
+
+    margin-top: 15px;
+
+    color:
+        #ffe8c7;
+
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   LOVE QUESTION
+===================================================== */
+
+.love-card {
+
+    position: relative;
+
+    min-height: 430px;
+
+    overflow: hidden;
+}
+
+.question {
+
+    font-size:
+        clamp(
+            30px,
+            8vw,
+            55px
+        );
+
+    font-weight: 900;
+
+    color: white;
+
+    text-shadow:
+        0 0 25px
+        #ff008c;
+}
+
+
+.love-emoji {
+
+    display: block;
+
+    font-size: 75px;
+
+    margin-bottom: 12px;
+
+    animation:
+        heartbeat
+        1s
+        infinite;
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform:
+            scale(1);
+    }
+
+    20% {
+        transform:
+            scale(1.2);
+    }
+
+    40% {
+        transform:
+            scale(1);
+    }
+
+    60% {
+        transform:
+            scale(1.12);
+    }
+}
+
+
+.love-buttons {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 180px;
+
+    margin-top: 25px;
+}
+
+
+.love-btn {
+
+    position: absolute;
+
+    top: 50%;
+
+    border: none;
+
+    border-radius: 100px;
+
+    padding:
+        15px
+        28px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        transform .35s ease,
+        font-size .35s ease,
+        padding .35s ease,
+        opacity .35s ease;
+}
+
+
+#yesBtn {
+
+    left: 50%;
+
+    transform:
+        translate(-110%, -50%);
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff0088,
+            #ff3b3b
+        );
+
+    box-shadow:
+        0 0 35px
+        rgba(
+            255,
+            0,
+            100,
+            .5
+        );
+}
+
+
+#noBtn {
+
+    left: 50%;
+
+    transform:
+        translate(15%, -50%);
+
+    color: #222;
+
+    background: white;
+}
+
+
+.love-note {
+
+    margin-top: 10px;
+
+    color:
+        #ffc5e3;
+
+    font-size: 14px;
+
+    min-height: 25px;
+}
+
+
+/* =====================================================
+   BIRTHDAY
+===================================================== */
+
+.birthday {
+
+    min-height: 95vh;
+}
+
+
+.crown {
+
+    font-size:
+        clamp(
+            60px,
+            17vw,
+            110px
+        );
+
+    animation:
+        crownFloat
+        2s
+        ease-in-out
+        infinite;
+
+    filter:
+        drop-shadow(
+            0 0 30px
+            gold
+        );
+}
+
+@keyframes crownFloat {
+
+    50% {
+        transform:
+            translateY(-15px);
+    }
+}
+
+
+.birthday-title {
+
+    font-size:
+        clamp(
+            40px,
+            11vw,
+            80px
+        );
+
+    margin-top: 15px;
+}
+
+
+.birthday-name {
+
+    margin-top: 15px;
+
+    font-size:
+        clamp(
+            27px,
+            8vw,
+            50px
+        );
+
+    font-weight: 900;
+
+    color: white;
+
+    text-shadow:
+
+        0 0 10px
+        #ff00a8,
+
+        0 0 30px
+        #ff00a8,
+
+        0 0 60px
+        #7b00ff;
+
+    animation:
+        namePulse
+        2s
+        infinite;
+}
+
+@keyframes namePulse {
+
+    50% {
+        transform:
+            scale(1.06);
+    }
+}
+
+
+.message {
+
+    font-size:
+        clamp(
+            17px,
+            4.7vw,
+            21px
+        );
+
+    line-height: 1.9;
+
+    color:
+        #fff1f9;
+}
+
+
+.message strong {
+
+    color:
+        #ff77bd;
+
+    text-shadow:
+        0 0 15px
+        #ff008c;
+}
+
+
+/* =====================================================
+   MEMORY GRID
+===================================================== */
+
+.memory-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            1fr
+        );
+
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+
+.memory {
+
+    padding:
+        18px
+        10px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            .06
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            255,
+            255,
+            .1
+        );
+
+    transition: .3s;
+}
+
+
+.memory:hover {
+
+    transform:
+        translateY(-8px)
+        rotate(2deg);
+
+    background:
+        rgba(
+            255,
+            0,
+            140,
+            .12
+        );
+}
+
+
+.memory span {
+
+    display: block;
+
+    font-size: 35px;
+
+    margin-bottom: 8px;
+}
+
+
+.memory p {
+
+    font-size: 13px;
+
+    color:
+        #f2d7e8;
+}
+
+
+.final-line {
+
+    margin-top: 30px;
+
+    font-size:
+        clamp(
+            20px,
+            5vw,
+            28px
+        );
+
+    font-weight: bold;
+
+    color: white;
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.floating {
+
+    position: fixed;
+
+    bottom: -60px;
+
+    z-index: 1;
+
+    pointer-events: none;
+
+    animation:
+        floatUp
+        linear
+        forwards;
+}
+
+@keyframes floatUp {
+
+    0% {
+
+        opacity: 0;
+
+        transform:
+            translateY(0)
+            scale(.5)
+            rotate(0);
+    }
+
+    10% {
+
+        opacity: 1;
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translate(
+                var(--drift),
+                -115vh
+            )
+            scale(1.3)
+            rotate(360deg);
+    }
+}
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+.confetti-piece {
+
+    position: fixed;
+
+    top: -20px;
+
+    pointer-events: none;
+
+    z-index: 9999;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .page {
+
+        padding:
+            10px
+            12px
+            40px;
+    }
+
+    .screen {
+
+        min-height: 95vh;
+    }
+
+    .card {
+
+        padding:
+            23px
+            15px;
+    }
+
+    #gameArea {
+
+        height: 280px;
+    }
+
+    .memory-grid {
+
+        grid-template-columns:
+            1fr;
+    }
+
+    .memory {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 15px;
+
+        text-align: left;
+    }
+
+    .memory span {
+
+        margin: 0;
+    }
+
+    .love-card {
+
+        min-height: 440px;
+    }
+
+    .love-buttons {
+
+        height: 210px;
+    }
+
+    #yesBtn {
+
+        left: 50%;
+
+        top: 40%;
+
+        transform:
+            translate(-50%, -50%);
+    }
+
+    #noBtn {
+
+        left: 50%;
+
+        top: 70%;
+
+        transform:
+            translate(-50%, -50%);
+    }
+
+    .love-btn {
+
+        padding:
+            14px
+            25px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     PARTICLES
+===================================================== -->
+
+<div id="particles"></div>
+
+
+<div class="page">
+
+
+<!-- =====================================================
+     SCREEN 1
+===================================================== -->
+
+<section
+    id="screen1"
+    class="screen active"
+>
+
+    <div class="emoji-title">
+        🎁
+    </div>
+
+    <h1>
+        WAIT...
+    </h1>
+
+    <p class="subtitle">
+        Someone has prepared something
+        extremely suspicious,
+        slightly crazy and dangerously cute
+        for you. 😌
+    </p>
+
+
+    <div class="card">
+
+        <h2>
+            🚨 IMPORTANT NOTICE 🚨
+        </h2>
+
+        <p class="subtitle">
+
+            Before you receive your birthday
+            surprise, you must survive a few
+            completely unnecessary challenges. 😂
+
+        </p>
+
+
+        <button
+            class="main-btn"
+            id="startBtn"
+        >
+            😎 I'M READY
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SCREEN 2
+===================================================== -->
+
+<section
+    id="screen2"
+    class="screen"
+>
+
+    <div class="emoji-title">
+        🏃‍♂️
+    </div>
+
+    <h1>
+        CATCH MY HEART!
+    </h1>
+
+    <p class="subtitle">
+
+        Apparently my heart is running away
+        from you. 💀
+
+        <br>
+
+        Catch <b>7 hearts</b>
+        before they escape!
+
+    </p>
+
+
+    <div class="card">
+
+        <div class="game-info">
+
+            Hearts caught:
+
+            <span
+                class="score"
+                id="score"
+            >
+                0
+            </span>
+
+            / 7
+
+        </div>
+
+
+        <div id="gameArea"></div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SCREEN 3
+===================================================== -->
+
+<section
+    id="screen3"
+    class="screen"
+>
+
+    <div class="emoji-title">
+        🍪
+    </div>
+
+    <h1>
+        COOKIE ATTACK!
+    </h1>
+
+    <p class="subtitle">
+
+        Tap the cookie
+        <b>15 times</b>.
+
+        <br>
+
+        Yes, this is a completely serious
+        scientific experiment. 🧐
+
+    </p>
+
+
+    <div class="card">
+
+        <div class="score">
+
+            Taps:
+
+            <span id="cookieScore">
+                0
+            </span>
+
+            / 15
+
+        </div>
+
+
+        <button
+            class="cookie"
+            id="cookie"
+            type="button"
+        >
+            🍪
+        </button>
+
+
+        <p
+            class="cookie-text"
+            id="cookieText"
+        >
+            The cookie is judging you.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SCREEN 4
+===================================================== -->
+
+<section
+    id="screen4"
+    class="screen"
+>
+
+    <div class="card love-card">
+
+        <span class="love-emoji">
+            🥺
+        </span>
+
+
+        <div class="question">
+            Do u love me?
+        </div>
+
+
+        <p class="subtitle">
+            Choose carefully... 😈
+        </p>
+
+
+        <div class="love-buttons">
+
+            <button
+                class="love-btn"
+                id="yesBtn"
+                type="button"
+            >
+                YES ❤️
+            </button>
+
+
+            <button
+                class="love-btn"
+                id="noBtn"
+                type="button"
+            >
+                NO 😏
+            </button>
+
+        </div>
+
+
+        <div
+            class="love-note"
+            id="loveNote"
+        >
+            There is definitely a correct
+            answer here. 👀
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     SCREEN 5
+===================================================== -->
+
+<section
+    id="screen5"
+    class="screen birthday"
+>
+
+    <div class="crown">
+        👑
+    </div>
+
+
+    <h1 class="birthday-title">
+        HAPPY BIRTHDAY
+    </h1>
+
+
+    <!-- CHANGE NAME HERE -->
+
+    <div class="birthday-name">
+        MY SOUL ❤️
+    </div>
+
+
+    <div class="card">
+
+        <div class="message">
+
+            Today is not just your birthday...
+
+            <br><br>
+
+            It's the day the universe decided
+            to make someone incredibly special
+            and send him into this crazy world. 🌎✨
+
+            <br><br>
+
+            And somehow,
+
+            <strong>
+                I got lucky enough to know you.
+            </strong>
+
+            ❤️
+
+            <br><br>
+
+            You are my favorite notification,
+            my favorite conversation,
+            my favorite person to annoy,
+            and honestly...
+
+            <br>
+
+            <strong>
+                my favorite everything. 🫶
+            </strong>
+
+            <br><br>
+
+
+            IMPORTANT THAT YOU MUST DO:
+
+            <br><br>
+
+            Eat well..
+            sleep well...
+            uru suthama samatha irukanum…
+            enna maranthurathaa…
+
+            <br><br>
+
+            LOVE YOU FOREVER...!!
+
+            <br><br>
+
+            Neeye enna maranthalum..
+            nan unna tha love pannuven 
+            atha ne maranthurathaaa…!!
+
+            I hope this year gives you
+            more happiness than you can handle,
+            more adventures than you expect,
+            and countless reasons to smile.
+
+            <br><br>
+
+
+
+            I hope this year gives you
+            more happiness than you can handle,
+            more adventures than you expect,
+            and countless reasons to smile.
+
+            <br><br>
+
+            Keep being the crazy,
+            wonderful,
+            annoying,
+            lovable human that you are.
+            😂❤️
+
+        </div>
+
+
+        <div class="memory-grid">
+
+
+            <div class="memory">
+
+                <span>
+                    😂
+                </span>
+
+                <p>
+                    For all the stupid laughs.
+                </p>
+
+            </div>
+
+
+            <div class="memory">
+
+                <span>
+                    🫶
+                </span>
+
+                <p>
+                    For being my safe place.
+                </p>
+
+            </div>
+
+
+            <div class="memory">
+
+                <span>
+                    ❤️
+                </span>
+
+                <p>
+                    For being my everything.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="final-line">
+
+            Happy Birthday, my love. ❤️
+
+            <br>
+
+            Now come here and give me a hug. 🫂
+
+        </div>
+
+    </div>
+
+
+    <button
+        class="main-btn"
+        id="celebrateBtn"
+        type="button"
+    >
+        🎉 ONE MORE CELEBRATION
+    </button>
+
+</section>
+
+
+</div>
+
+
+
+<script>
+
+/* =====================================================
+   SCREEN CONTROL
+===================================================== */
+
+function showScreen(number) {
+
+    const screens =
+        document.querySelectorAll(".screen");
+
+    screens.forEach(function(screen) {
+
+        screen.classList.remove("active");
+
+    });
+
+
+    const target =
+        document.getElementById(
+            "screen" + number
+        );
+
+
+    if (target) {
+
+        target.classList.add("active");
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    }
+
+}
+
+
+
+/* =====================================================
+   GAME 1
+===================================================== */
+
+let heartScore = 0;
+
+let heartTimer = null;
+
+let heartGameFinished = false;
+
+
+const gameArea =
+    document.getElementById("gameArea");
+
+
+const scoreElement =
+    document.getElementById("score");
+
+
+function startHeartGame() {
+
+    clearInterval(heartTimer);
+
+    heartScore = 0;
+
+    heartGameFinished = false;
+
+    scoreElement.textContent = "0";
+
+    gameArea.innerHTML = "";
+
+    spawnHeart();
+
+
+    heartTimer =
+        setInterval(function() {
+
+            if (
+                !heartGameFinished &&
+                gameArea.querySelectorAll(
+                    ".catch-heart"
+                ).length < 2
+            ) {
+
+                spawnHeart();
+
+            }
+
+        }, 900);
+
+}
+
+
+
+function spawnHeart() {
+
+    if (heartGameFinished) {
+        return;
+    }
+
+
+    const heart =
+        document.createElement("button");
+
+
+    heart.type = "button";
+
+    heart.className =
+        "catch-heart";
+
+
+    const hearts = [
+        "❤️",
+        "💖",
+        "💕",
+        "💗",
+        "💘"
+    ];
+
+
+    heart.textContent =
+        hearts[
+            Math.floor(
+                Math.random() *
+                hearts.length
+            )
+        ];
+
+
+    const maxX =
+        Math.max(
+            10,
+            gameArea.clientWidth - 65
+        );
+
+
+    const maxY =
+        Math.max(
+            10,
+            gameArea.clientHeight - 65
+        );
+
+
+    heart.style.left =
+        Math.max(
+            5,
+            Math.random() * maxX
+        ) + "px";
+
+
+    heart.style.top =
+        Math.max(
+            5,
+            Math.random() * maxY
+        ) + "px";
+
+
+    heart.addEventListener(
+        "click",
+        function() {
+
+            if (heartGameFinished) {
+                return;
+            }
+
+
+            const x =
+                heart.offsetLeft;
+
+
+            const y =
+                heart.offsetTop;
+
+
+            heart.remove();
+
+
+            heartScore++;
+
+
+            scoreElement.textContent =
+                heartScore;
+
+
+            smallExplosion(x, y);
+
+
+            if (heartScore >= 7) {
+
+                finishHeartGame();
+
+            }
+
+        }
+    );
+
+
+    gameArea.appendChild(heart);
+
+
+    setTimeout(function() {
+
+        if (
+            heart.isConnected &&
+            !heartGameFinished
+        ) {
+
+            heart.remove();
+
+        }
+
+    }, 1800);
+
+}
+
+
+
+function finishHeartGame() {
+
+    heartGameFinished = true;
+
+    clearInterval(heartTimer);
+
+
+    gameArea.innerHTML = `
+
+        <div style="
+            height:100%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            flex-direction:column;
+            gap:15px;
+            font-size:28px;
+        ">
+
+            🎯 PERFECT!
+
+            <span style="
+                font-size:17px;
+                color:#ffd6ed;
+            ">
+
+                You caught my heart. 😌❤️
+
+            </span>
+
+        </div>
+
+    `;
+
+
+    createConfetti(80);
+
+
+    setTimeout(function() {
+
+        showScreen(3);
+
+        resetCookieGame();
+
+    }, 1700);
+
+}
+
+
+
+/* =====================================================
+   COOKIE GAME
+===================================================== */
+
+let cookieScore = 0;
+
+let cookieFinished = false;
+
+
+const cookie =
+    document.getElementById("cookie");
+
+
+const cookieScoreElement =
+    document.getElementById(
+        "cookieScore"
+    );
+
+
+const cookieText =
+    document.getElementById(
+        "cookieText"
+    );
+
+
+const cookieMessages = [
+
+    "Stop attacking the cookie. 😂",
+
+    "The cookie is getting nervous.",
+
+    "WHY ARE YOU DOING THIS?! 😭",
+
+    "Almost there!",
+
+    "The cookie regrets everything.",
+
+    "COOKIE POWER!!! 🍪",
+
+    "Okay, that's enough violence.",
+
+    "You're unstoppable.",
+
+    "ONE MORE!",
+
+    "THE COOKIE HAS ACCEPTED ITS FATE."
+
+];
+
+
+function resetCookieGame() {
+
+    cookieScore = 0;
+
+    cookieFinished = false;
+
+    cookieScoreElement.textContent = "0";
+
+    cookie.style.display = "block";
+
+    cookie.style.transform = "scale(1)";
+
+    cookieText.textContent =
+        "The cookie is judging you.";
+
+}
+
+
+
+cookie.addEventListener(
+    "click",
+    function() {
+
+        if (cookieFinished) {
+            return;
+        }
+
+
+        cookieScore++;
+
+
+        cookieScoreElement.textContent =
+            cookieScore;
+
+
+        const scale =
+            1 +
+            Math.random() * .15;
+
+
+        const rotation =
+            Math.random() * 20 - 10;
+
+
+        cookie.style.transform =
+            `scale(${scale})
+             rotate(${rotation}deg)`;
+
+
+        cookieText.textContent =
+            cookieMessages[
+                Math.min(
+                    cookieScore - 1,
+                    cookieMessages.length - 1
+                )
+            ];
+
+
+        if (cookieScore >= 15) {
+
+            finishCookieGame();
+
+        }
+
+    }
+);
+
+
+
+function finishCookieGame() {
+
+    cookieFinished = true;
+
+    cookie.style.display = "none";
+
+
+    cookieText.innerHTML = `
+
+        🍪 The cookie has officially
+        surrendered. 😂
+
+        <br><br>
+
+        Preparing your final question...
+
+    `;
+
+
+    createConfetti(150);
+
+
+    setTimeout(function() {
+
+        showScreen(4);
+
+        resetLoveQuestion();
+
+    }, 1800);
+
+}
+
+
+
+/* =====================================================
+   LOVE QUESTION
+===================================================== */
+
+let noClicks = 0;
+
+
+const yesBtn =
+    document.getElementById(
+        "yesBtn"
+    );
+
+
+const noBtn =
+    document.getElementById(
+        "noBtn"
+    );
+
+
+const loveNote =
+    document.getElementById(
+        "loveNote"
+    );
+
+
+function resetLoveQuestion() {
+
+    noClicks = 0;
+
+
+    yesBtn.textContent =
+        "YES ❤️";
+
+
+    noBtn.textContent =
+        "NO 😏";
+
+
+    yesBtn.style.opacity = "1";
+
+    noBtn.style.opacity = "1";
+
+
+    yesBtn.style.fontSize = "";
+
+    yesBtn.style.padding = "";
+
+
+    noBtn.style.fontSize = "";
+
+    noBtn.style.padding = "";
+
+
+    if (window.innerWidth <= 600) {
+
+        yesBtn.style.transform =
+            "translate(-50%, -50%)";
+
+        noBtn.style.transform =
+            "translate(-50%, -50%)";
+
+    } else {
+
+        yesBtn.style.transform =
+            "translate(-110%, -50%)";
+
+        noBtn.style.transform =
+            "translate(15%, -50%)";
+
+    }
+
+
+    loveNote.textContent =
+        "There is definitely a correct answer here. 👀";
+
+}
+
+
+
+noBtn.addEventListener(
+    "click",
+    noClicked
+);
+
+
+
+function noClicked() {
+
+    noClicks++;
+
+
+    const yesScale =
+        Math.min(
+            1 + noClicks * .38,
+            4
+        );
+
+
+    const noScale =
+        Math.max(
+            1 - noClicks * .15,
+            .25
+        );
+
+
+    const mobile =
+        window.innerWidth <= 600;
+
+
+    if (mobile) {
+
+        yesBtn.style.transform =
+            `translate(-50%, -50%)
+             scale(${yesScale})`;
+
+
+        noBtn.style.transform =
+            `translate(-50%, -50%)
+             scale(${noScale})`;
+
+    } else {
+
+        yesBtn.style.transform =
+            `translate(-110%, -50%)
+             scale(${yesScale})`;
+
+
+        noBtn.style.transform =
+            `translate(15%, -50%)
+             scale(${noScale})`;
+
+    }
+
+
+    noBtn.style.opacity =
+        Math.max(
+            1 - noClicks * .1,
+            .35
+        );
+
+
+    const messages = [
+
+        "Are you sure? 👀",
+
+        "Wrong button. Try again. 😂",
+
+        "Nice try! 😌",
+
+        "The YES button is looking pretty good now...",
+
+        "Why are you fighting destiny? 😭",
+
+        "NO is becoming microscopic. 😂",
+
+        "Bro... just press YES. 💀",
+
+        "Okay, I am making YES HUGE now.",
+
+        "You have been warned. 😈"
+
+    ];
+
+
+    loveNote.textContent =
+        messages[
+            Math.min(
+                noClicks - 1,
+                messages.length - 1
+            )
+        ];
+
+
+    createTinyHeartBurst();
+
+
+    if (noClicks >= 6) {
+
+        noBtn.textContent =
+            "no 🥺";
+
+        noBtn.style.fontSize =
+            "10px";
+
+        noBtn.style.padding =
+            "7px 10px";
+
+    }
+
+}
+
+
+
+/* =====================================================
+   YES BUTTON
+===================================================== */
+
+yesBtn.addEventListener(
+    "click",
+    yesClicked
+);
+
+
+
+function yesClicked() {
+
+    loveNote.textContent =
+        "I KNEW IT!!! 😭❤️";
+
+
+    yesBtn.textContent =
+        "I LOVE YOU TOO ❤️";
+
+
+    yesBtn.style.transform =
+        "translate(-50%, -50%) scale(1.5)";
+
+
+    noBtn.style.opacity = "0";
+
+
+    createConfetti(300);
+
+    createHeartExplosion();
+
+
+    setTimeout(function() {
+
+        showScreen(5);
+
+        birthdayCelebration();
+
+    }, 1500);
+
+}
+
+
+
+/* =====================================================
+   CONFETTI
+===================================================== */
+
+const confettiColors = [
+
+    "#ff007f",
+
+    "#ffcc00",
+
+    "#00e5ff",
+
+    "#7cff00",
+
+    "#ffffff",
+
+    "#9d4edd",
+
+    "#ff5d8f"
+
+];
+
+
+function createConfetti(amount) {
+
+    amount =
+        amount || 150;
+
+
+    for (
+        let i = 0;
+        i < amount;
+        i++
+    ) {
+
+        const piece =
+            document.createElement(
+                "div"
+            );
+
+
+        piece.className =
+            "confetti-piece";
+
+
+        piece.style.left =
+            Math.random() * 100 +
+            "vw";
+
+
+        piece.style.width =
+            Math.random() * 10 +
+            4 +
+            "px";
+
+
+        piece.style.height =
+            Math.random() * 16 +
+            5 +
+            "px";
+
+
+        piece.style.background =
+            confettiColors[
+                Math.floor(
+                    Math.random() *
+                    confettiColors.length
+                )
+            ];
+
+
+        piece.style.borderRadius =
+            Math.random() > .5
+                ? "50%"
+                : "2px";
+
+
+        document.body.appendChild(
+            piece
+        );
+
+
+        const duration =
+            Math.random() * 2500 +
+            2500;
+
+
+        const x =
+            (Math.random() - .5) *
+            600;
+
+
+        const rotation =
+            Math.random() *
+            1200 -
+            600;
+
+
+        const animation =
+            piece.animate(
+
+                [
+
+                    {
+                        transform:
+                            "translate(0,0) rotate(0)",
+
+                        opacity: 1
+
+                    },
+
+                    {
+
+                        transform:
+                            `translate(
+                                ${x}px,
+                                110vh
+                            )
+                            rotate(
+                                ${rotation}deg
+                            )`,
+
+                        opacity: .8
+
+                    }
+
+                ],
+
+                {
+
+                    duration:
+                        duration,
+
+                    easing:
+                        "cubic-bezier(.25,.46,.45,.94)"
+
+                }
+
+            );
+
+
+        animation.onfinish =
+            function() {
+
+                piece.remove();
+
+            };
+
+    }
+
+}
+
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+function createFloatingHeart() {
+
+    const heart =
+        document.createElement(
+            "div"
+        );
+
+
+    heart.className =
+        "floating";
+
+
+    const emojis = [
+
+        "❤️",
+        "💖",
+        "💕",
+        "💗",
+        "💓",
+        "✨",
+        "🥰"
+
+    ];
+
+
+    heart.textContent =
+        emojis[
+            Math.floor(
+                Math.random() *
+                emojis.length
+            )
+        ];
+
+
+    heart.style.left =
+        Math.random() * 100 +
+        "vw";
+
+
+    heart.style.fontSize =
+        Math.random() * 28 +
+        15 +
+        "px";
+
+
+    heart.style.setProperty(
+
+        "--drift",
+
+        (Math.random() - .5) *
+        220 +
+        "px"
+
+    );
+
+
+    const duration =
+        Math.random() * 5 + 5;
+
+
+    heart.style.animationDuration =
+        duration + "s";
+
+
+    document.body.appendChild(
+        heart
+    );
+
+
+    setTimeout(
+        function() {
+
+            heart.remove();
+
+        },
+        (duration + 1) * 1000
+    );
+
+}
+
+
+
+/* Create hearts continuously */
+
+setInterval(
+    createFloatingHeart,
+    700
+);
+
+
+
+/* =====================================================
+   HEART EXPLOSION
+===================================================== */
+
+function createHeartExplosion() {
+
+    const emojis = [
+
+        "❤️",
+        "💖",
+        "💕",
+        "💗",
+        "💓",
+        "💘",
+        "🥰",
+        "😍",
+        "✨",
+        "🎉",
+        "🫶"
+
+    ];
+
+
+    for (
+        let i = 0;
+        i < 100;
+        i++
+    ) {
+
+        setTimeout(
+            function() {
+
+                const heart =
+                    document.createElement(
+                        "div"
+                    );
+
+
+                heart.textContent =
+                    emojis[
+                        Math.floor(
+                            Math.random() *
+                            emojis.length
+                        )
+                    ];
+
+
+                heart.style.position =
+                    "fixed";
+
+
+                heart.style.left =
+                    "50%";
+
+
+                heart.style.top =
+                    "50%";
+
+
+                heart.style.fontSize =
+                    Math.random() * 35 +
+                    15 +
+                    "px";
+
+
+                heart.style.zIndex =
+                    "10000";
+
+
+                heart.style.pointerEvents =
+                    "none";
+
+
+                document.body.appendChild(
+                    heart
+                );
+
+
+                const angle =
+                    Math.random() *
+                    Math.PI *
+                    2;
+
+
+                const distance =
+                    Math.random() *
+                    500 +
+                    100;
+
+
+                const x =
+                    Math.cos(angle) *
+                    distance;
+
+
+                const y =
+                    Math.sin(angle) *
+                    distance;
+
+
+                const animation =
+                    heart.animate(
+
+                        [
+
+                            {
+
+                                transform:
+                                    "translate(-50%,-50%) scale(.2)",
+
+                                opacity: 1
+
+                            },
+
+                            {
+
+                                transform:
+                                    `translate(
+                                        calc(-50% + ${x}px),
+                                        calc(-50% + ${y}px)
+                                    )
+                                    rotate(
+                                        ${Math.random() * 720}deg
+                                    )
+                                    scale(1.5)`,
+
+                                opacity: 0
+
+                            }
+
+                        ],
+
+                        {
+
+                            duration:
+                                Math.random() *
+                                1500 +
+                                1200,
+
+                            easing:
+                                "cubic-bezier(.2,.8,.3,1)"
+
+                        }
+
+                    );
+
+
+                animation.onfinish =
+                    function() {
+
+                        heart.remove();
+
+                    };
+
+            },
+            i * 12
+        );
+
+    }
+
+}
+
+
+
+/* =====================================================
+   SMALL HEART EXPLOSION
+===================================================== */
+
+function smallExplosion(x, y) {
+
+    for (
+        let i = 0;
+        i < 8;
+        i++
+    ) {
+
+        const spark =
+            document.createElement(
+                "div"
+            );
+
+
+        spark.textContent =
+            "✨";
+
+
+        spark.style.position =
+            "absolute";
+
+
+        spark.style.left =
+            x + "px";
+
+
+        spark.style.top =
+            y + "px";
+
+
+        spark.style.pointerEvents =
+            "none";
+
+
+        spark.style.fontSize =
+            "18px";
+
+
+        spark.style.zIndex =
+            "20";
+
+
+        gameArea.appendChild(
+            spark
+        );
+
+
+        const angle =
+            Math.random() *
+            Math.PI *
+            2;
+
+
+        const distance =
+            Math.random() *
+            50 +
+            20;
+
+
+        const moveX =
+            Math.cos(angle) *
+            distance;
+
+
+        const moveY =
+            Math.sin(angle) *
+            distance;
+
+
+        const animation =
+            spark.animate(
+
+                [
+
+                    {
+
+                        transform:
+                            "translate(0,0) scale(.3)",
+
+                        opacity: 1
+
+                    },
+
+                    {
+
+                        transform:
+                            `translate(
+                                ${moveX}px,
+                                ${moveY}px
+                            )
+                            scale(1.3)`,
+
+                        opacity: 0
+
+                    }
+
+                ],
+
+                {
+
+                    duration: 500,
+
+                    easing: "ease-out"
+
+                }
+
+            );
+
+
+        animation.onfinish =
+            function() {
+
+                spark.remove();
+
+            };
+
+    }
+
+}
+
+
+
+/* =====================================================
+   TINY HEART BURST
+===================================================== */
+
+function createTinyHeartBurst() {
+
+    const emojis = [
+        "❤️",
+        "💕",
+        "💗",
+        "✨"
+    ];
+
+
+    for (
+        let i = 0;
+        i < 10;
+        i++
+    ) {
+
+        const heart =
+            document.createElement(
+                "div"
+            );
+
+
+        heart.textContent =
+            emojis[
+                Math.floor(
+                    Math.random() *
+                    emojis.length
+                )
+            ];
+
+
+        heart.style.position =
+            "fixed";
+
+
+        heart.style.left =
+            "50%";
+
+
+        heart.style.top =
+            "55%";
+
+
+        heart.style.zIndex =
+            "10000";
+
+
+        heart.style.pointerEvents =
+            "none";
+
+
+        heart.style.fontSize =
+            "20px";
+
+
+        document.body.appendChild(
+            heart
+        );
+
+
+        const x =
+            (Math.random() - .5) *
+            250;
+
+
+        const y =
+            (Math.random() - .5) *
+            180;
+
+
+        const animation =
+            heart.animate(
+
+                [
+
+                    {
+
+                        transform:
+                            "translate(-50%,-50%) scale(.2)",
+
+                        opacity: 1
+
+                    },
+
+                    {
+
+                        transform:
+                            `translate(
+                                calc(-50% + ${x}px),
+                                calc(-50% + ${y}px)
+                            )
+                            scale(1.2)`,
+
+                        opacity: 0
+
+                    }
+
+                ],
+
+                {
+
+                    duration: 800,
+
+                    easing: "ease-out"
+
+                }
+
+            );
+
+
+        animation.onfinish =
+            function() {
+
+                heart.remove();
+
+            };
+
+    }
+
+}
+
+
+
+/* =====================================================
+   BIRTHDAY CELEBRATION
+===================================================== */
+
+function birthdayCelebration() {
+
+    createConfetti(250);
+
+    createHeartExplosion();
+
+
+    for (
+        let i = 0;
+        i < 35;
+        i++
+    ) {
+
+        setTimeout(
+            function() {
+
+                createFloatingHeart();
+
+            },
+            i * 80
+        );
+
+    }
+
+}
+
+
+
+/* =====================================================
+   CELEBRATE AGAIN
+===================================================== */
+
+function celebrateAgain() {
+
+    createConfetti(300);
+
+    createHeartExplosion();
+
+
+    for (
+        let i = 0;
+        i < 40;
+        i++
+    ) {
+
+        setTimeout(
+            function() {
+
+                createFloatingHeart();
+
+            },
+            i * 70
+        );
+
+    }
+
+}
+
+
+
+/* =====================================================
+   BACKGROUND PARTICLES
+===================================================== */
+
+function createParticles() {
+
+    const container =
+        document.getElementById(
+            "particles"
+        );
+
+
+    for (
+        let i = 0;
+        i < 45;
+        i++
+    ) {
+
+        const particle =
+            document.createElement(
+                "div"
+            );
+
+
+        particle.style.position =
+            "fixed";
+
+
+        const size =
+            Math.random() * 4 + 2;
+
+
+        particle.style.width =
+            size + "px";
+
+
+        particle.style.height =
+            size + "px";
+
+
+        particle.style.left =
+            Math.random() * 100 +
+            "vw";
+
+
+        particle.style.top =
+            Math.random() * 100 +
+            "vh";
+
+
+        particle.style.borderRadius =
+            "50%";
+
+
+        particle.style.background =
+            Math.random() > .5
+                ? "#ff4da6"
+                : "#bd7cff";
+
+
+        particle.style.boxShadow =
+            "0 0 10px currentColor";
+
+
+        particle.style.opacity =
+            Math.random() * .7 + .2;
+
+
+        particle.style.pointerEvents =
+            "none";
+
+
+        particle.animate(
+
+            [
+
+                {
+
+                    transform:
+                        "translateY(0)",
+
+                    opacity: .2
+
+                },
+
+                {
+
+                    transform:
+                        `translateY(
+                            -${Math.random() * 300 + 200}px
+                        )`,
+
+                    opacity: .8
+
+                },
+
+                {
+
+                    transform:
+                        `translateY(
+                            -${Math.random() * 600 + 400}px
+                        )`,
+
+                    opacity: 0
+
+                }
+
+            ],
+
+            {
+
+                duration:
+                    Math.random() *
+                    8000 +
+                    6000,
+
+                iterations:
+                    Infinity
+
+            }
+
+        );
+
+
+        container.appendChild(
+            particle
+        );
+
+    }
+
+}
+
+
+
+/* =====================================================
+   BUTTON EVENTS
+===================================================== */
+
+/*
+   IMPORTANT:
+   We use addEventListener instead of
+   inline onclick attributes.
+*/
+
+
+document
+    .getElementById("startBtn")
+    .addEventListener(
+        "click",
+        function() {
+
+            showScreen(2);
+
+            startHeartGame();
+
+        }
+    );
+
+
+document
+    .getElementById("celebrateBtn")
+    .addEventListener(
+        "click",
+        celebrateAgain
+    );
+
+
+
+/* =====================================================
+   START BACKGROUND EFFECTS
+===================================================== */
+
+createParticles();
+
+
+/* =====================================================
+   INITIAL STATE
+===================================================== */
+
+showScreen(1);
+
+</script>
+
+</body>
+</html>
